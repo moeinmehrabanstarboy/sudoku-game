@@ -39,7 +39,7 @@ h1 span{color:#52bda4}
 .numbers button{height:39px;border:1px solid #d9eae3;border-radius:9px;background:#eff8f4;color:var(--teal);font:700 17px Arial;cursor:pointer;transition:background .15s,transform .15s}
 .numbers button:hover{background:#d9f0e6;transform:translateY(-2px)}
 .game-actions{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
-.game-actions button{border:1px solid #dce9e4;border-radius:8px;padding:8px 12px;background:#fff;color:#56766e;font:700 10px inherit;font-family:inherit;font-size:10px;cursor:pointer}
+.game-actions button{border:1px solid #dce9e4;border-radius:8px;padding:8px 12px;background:#fff;color:#56766e;font-family:inherit;font-size:10px;font-weight:700;cursor:pointer}
 .game-actions button.active{border-color:#159984;background:#e0f4eb;color:#107667}
 .keyboard-hint{margin-right:auto;color:#94a7a0;font-size:8px}
 .message{min-height:43px;display:flex;align-items:center;margin:15px 0 0;padding:10px 13px;border-radius:10px;background:#f0f8f4;color:#4a776b;font-size:10px}
