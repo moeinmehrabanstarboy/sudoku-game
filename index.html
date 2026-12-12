@@ -1,1 +1,49 @@
-<!doctype html><html lang="fa" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>بازی سودوکو — تمرین روزانه</title><link rel="stylesheet" href="style.css"></head><body><main class="app"><header><div><p class="eyebrow">تمرین روزانه ذهن</p><h1>سودوکو</h1><p class="sub">کمی تمرکز، نتیجه‌ای بزرگ دارد.</p></div><div class="level">کلاسیک · ۹×۹</div></header><section class="toolbar"><label>سطح دشواری <select id="difficulty"><option value="easy">آسان</option><option value="medium">متوسط</option><option value="hard">سخت</option></select></label><button id="new">بازی جدید</button><button id="check" class="secondary">بررسی</button></section><div id="board" class="board" role="grid" aria-label="جدول سودوکو"></div><div class="numbers" id="numbers" aria-label="انتخاب عدد"></div><footer><span id="message" aria-live="polite">یک خانه را انتخاب کنید و سپس عدد موردنظر را بزنید.</span><button id="erase" class="text-btn">پاک‌کردن خانه</button></footer></main><script src="app.js"></script></body></html>
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#102c2d">
+  <meta name="description" content="GRID — بازی سودوکو با سه سطح دشواری، یادداشت کاندیدها و تایمر.">
+  <meta property="og:title" content="GRID — A quieter kind of challenge">
+  <meta property="og:description" content="A focused Sudoku game with notes, timer and keyboard controls.">
+  <title>GRID — استودیوی سودوکو</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <header class="game-header">
+      <div><p class="eyebrow">THINK CLEAR · PLAY CALM</p><h1>سودوکو<span>.</span></h1><p class="sub">تمرکز، منطق و یک قدم در هر نوبت.</p></div>
+      <div class="game-mark" aria-hidden="true">G<span>✳</span></div>
+    </header>
+
+    <section class="toolbar" aria-label="تنظیمات بازی">
+      <label for="difficulty">سطح دشواری
+        <select id="difficulty"><option value="easy">آسان</option><option value="medium">متوسط</option><option value="hard">سخت</option></select>
+      </label>
+      <button id="new" type="button" class="primary">بازی جدید <span aria-hidden="true">↻</span></button>
+      <button id="check" type="button" class="secondary">بررسی پاسخ</button>
+    </section>
+
+    <section class="game-stats" aria-label="وضعیت بازی">
+      <div><span class="stat-icon">◷</span><div><small>زمان بازی</small><strong id="timer">00:00</strong></div></div>
+      <div><span class="stat-icon">✦</span><div><small>بررسی‌های نادرست</small><strong id="mistakes">۰</strong></div></div>
+      <div class="stat-level"><span>GRID / 09×09</span><small>CLASSIC MODE</small></div>
+    </section>
+
+    <div id="board" class="board" role="grid" aria-label="جدول سودوکو" dir="ltr"></div>
+    <div class="numbers" id="numbers" aria-label="انتخاب عدد" dir="ltr"></div>
+
+    <div class="game-actions">
+      <button id="notes" type="button" aria-pressed="false">یادداشت</button>
+      <button id="erase" type="button">پاک‌کردن خانه</button>
+      <span class="keyboard-hint">کلیدهای ۱ تا ۹ · جهت‌ها برای حرکت · Delete برای پاک‌کردن</span>
+    </div>
+    <p id="message" class="message" role="status" aria-live="polite">یک خانه را انتخاب کنید و عدد دلخواه را وارد کنید.</p>
+    <footer class="game-footer"><span>GRID / LOGIC IN MOTION</span><span>پازل‌ها و پیشرفت در همین نشست مرورگر نگهداری می‌شوند.</span></footer>
+  </main>
+
+  <script src="sudoku-core.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
