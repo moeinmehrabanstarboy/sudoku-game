@@ -1,7 +1,6 @@
-@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800;900&display=swap');
 :root{color-scheme:light;--ink:#183737;--muted:#77918c;--teal:#138879;--deep:#102c2d;--mint:#e2f5ef;--line:#d5e6e1}
 *{box-sizing:border-box}
-body{margin:0;min-height:100vh;padding:34px 16px;background:radial-gradient(circle at 8% 10%,#d9f0e9,transparent 28%),radial-gradient(circle at 92% 87%,#dcebe7,transparent 27%),#f2f7f4;color:var(--ink);font-family:'Vazirmatn',Tahoma,sans-serif}
+body{margin:0;min-height:100vh;padding:34px 16px;background:radial-gradient(circle at 8% 10%,#d9f0e9,transparent 28%),radial-gradient(circle at 92% 87%,#dcebe7,transparent 27%),#f2f7f4;color:var(--ink);font-family:Tahoma,Arial,sans-serif}
 .app{width:min(100%,650px);margin:auto;padding:30px 34px 22px;border:1px solid #fff;border-radius:26px;background:#ffffffed;box-shadow:0 28px 80px #173a3514}
 .game-header{display:flex;align-items:center;justify-content:space-between}
 .eyebrow{font:800 9px Arial;letter-spacing:2px;color:var(--teal);margin:0 0 7px}
